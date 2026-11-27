@@ -2,9 +2,9 @@
 
 **20 ans de .NET, de WinForms à .NET 10.** Back-end, API, SQL Server et modernisation de legacy, dans la logistique, l'assurance, les paris en ligne, la défense et l'industrie.
 
-📍 Orléans (45) · Full remote ou hybride, partout en France
-📅 **Disponible à partir du 18 janvier 2027** — CDI ou mission freelance
-🌐 [cyanninfo-freelance.com](https://cyanninfo-freelance.com) · ✉️ [ytriquet@gmail.com](mailto:ytriquet@gmail.com)
+📍 Orléans (45) · Full remote ou hybride, partout en France\
+📅 **Disponible à partir du 18 janvier 2027** — CDI ou mission freelance\
+🌐 [cyanninfo-freelance.com](https://cyanninfo-freelance.com) · ✉️ [cyanninfo@gmail.com](mailto:cyanninfo@gmail.com)
 
 ---
 
@@ -21,6 +21,7 @@
 ![C#](https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=dotnet&logoColor=white)
 ![.NET](https://img.shields.io/badge/.NET_10_%2F_8-512BD4?style=flat-square&logo=dotnet&logoColor=white)
 ![ASP.NET](https://img.shields.io/badge/ASP.NET_Core-512BD4?style=flat-square&logo=dotnet&logoColor=white)
+![.NET MAUI](https://img.shields.io/badge/.NET_MAUI-512BD4?style=flat-square&logo=dotnet&logoColor=white)
 ![Blazor](https://img.shields.io/badge/Blazor-512BD4?style=flat-square&logo=blazor&logoColor=white)
 ![VB.NET](https://img.shields.io/badge/VB.NET-004880?style=flat-square&logo=dotnet&logoColor=white)
 ![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white)
@@ -31,7 +32,7 @@
 ![GitLab CI](https://img.shields.io/badge/GitLab_CI-FC6D26?style=flat-square&logo=gitlab&logoColor=white)
 ![SonarQube](https://img.shields.io/badge/SonarQube-4E9BCD?style=flat-square&logo=sonarqube&logoColor=white)
 
-**Aussi :** Entity Framework Core, Dapper, MediatR, FluentValidation, CAP, WCF, WPF, WinForms, MSMQ, SSIS, xUnit, Moq, Swagger, Postman, Git, TFS.
+**Aussi :** Entity Framework Core, CommunityToolkit.Mvvm, SQLite, Dapper, MediatR, FluentValidation, CAP, WCF, WPF, WinForms, MSMQ, SSIS, xUnit, Moq, Swagger, Postman, Git, TFS.
 
 ## Quelques réalisations
 
@@ -46,6 +47,8 @@
 
 ## Projets publics
 
+- [**CROA — Compte rendu d'activité**](https://cyanninfo.github.io/croa/) — application mobile de saisie du temps pour indépendants : saisie au jour ou à l'heure, calendrier avec jours fériés, rappels avec enregistrement depuis la notification, compte rendu mensuel en PDF par client (HT, TVA, TTC) envoyé par mail. Données stockées uniquement sur le téléphone, sans compte ni publicité. En test avant sa sortie sur Google Play.\
+  *Stack : .NET 10 MAUI (Android, iOS), MVVM avec CommunityToolkit.Mvvm, SQLite, notifications locales, cœur métier sans dépendance MAUI (règles, calculs, générateur PDF intégré), tests xUnit.*
 - [**public / EOS.Web.Image**](https://github.com/cyanninfo/public) — application Blazor WebAssembly + API ASP.NET Core de mise en forme d'images, hébergée sur Azure App Service
 - [**MailBotEBP**](https://github.com/cyanninfo/MailBotEBP-releases) — automatisation de l'envoi des factures par e-mail depuis EBP Facturation
 
