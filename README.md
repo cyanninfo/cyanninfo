@@ -4,7 +4,7 @@
 
 📍 Orléans (45) · Full remote ou hybride, partout en France
 📅 **Disponible à partir du 18 janvier 2027** — CDI ou mission freelance
-🌐 [cyanninfo-freelance.com](https://cyanninfo-freelance.com) · ✉️ [cyanninfo@gmail.com](mailto:cyanninfo@gmail.com)
+🌐 [cyanninfo-freelance.com](https://cyanninfo-freelance.com) · ✉️ [ytriquet@gmail.com](mailto:ytriquet@gmail.com)
 
 ---
 
